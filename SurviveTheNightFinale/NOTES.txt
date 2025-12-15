@@ -1,0 +1,86 @@
+NOTES:
+Concept Ideas planning:
+Oct 1, 2023
+
+Build Project Started:
+Oct 23, 2024
+
+Build Project Finished:
+Dec 6, 2024
+
+Playtest, rebalance and changes Starts:
+Dec 7, 2024
+
+Project Finished:
+Dec 26, 2024
+
+
+Developer Description:
+This is one of my very first big project that I made, probably my current magnum opus. The development of this game is very hard for me as a rookie developer. If you
+may ask, which part of the development is the hardest, I say the hardest part would be the implementation of the functionalities, especially on the movement of player and the enemy. This alone took me 1 week to implement JUST the movement of the player because of how obscured and hard the logic I needed to make this functionality possible. 
+
+After building and fixing bugs, the build is finally done. I would like to thank BP and AOSHI for playtesting my game, they are the ones that suggested that the game is too hard and needs to rebalance the difficulties. I would also like to thank kuya FROUEN for suggestions, although some of the suggestions didn't ended up in the final project due to time constraint (sorry, ill update the game again in the future to add your suggestions ya).
+
+Looking back at the concept ideas to the final project, I would believed that my old self creating this idea would be very disappointed at me hahaha, but I would also believed that he will understand the reason of why some of the concept ideas didn't ended up in the final project. I actually going to give myself a 5/10 in this project since I know that there is still room for improvement in making of this game. I'll apply all of the learnings that I learned while making this game to my second project, And I hope my second project will be much more better not only for the output but to my experience as well.
+
+-DanV 
+
+Questions:
+Q: I can't open the jar file.
+You probably need to download JDK first before you open the file.
+Step 1: Go to the Setup Folder.
+Step 2: Open JavaSetup8u431 to download JDK.
+Step 3: Once you finish download the JDK, go back to the Jar file and open it again.
+
+You might encounter where the OS ask you which program would you open this jar file, always click the JVM.
+
+Q: Can I put the jar file outside of the folder?
+NO, you cannot put the jar file outside of the folder, it will now work.
+
+Q: How should I reset my data?
+If you want to reset your data, just hold down esc button anywhere. (Take note that this wont work during the game).
+
+HOW TO OPEN THE GAME:
+OPEN THE JAR FILE WITHIN THE FOLDER, DO NOT OPEN THE JAR FILE OUTSIDE OF ITS FOLDER.
+
+CLICK THE JAR FILE ONLY. TY.
+
+CREDITS:
+Editing Tools:
+Canva Editor (Education Pro)
+
+8D Audio:
+AudioAlter
+SongPeel
+
+Background Menu Image:
+https://renewedhomesmi.com/2019/12/13/what-can-i-do-about-the-abandoned-house-next-door/
+Background music:
+https://www.youtube.com/watch?v=lDNGlG71AR8&list=PLqi51aibKx1kyQOqn8r_84VPRhgxw2Co7&index=2
+SFX:
+Jumpscare sound:
+https://www.youtube.com/watch?v=SpvkvVRtL7Q
+Jumpscare Image:
+https://www.reddit.com/r/analog_horror/comments/11d85lp/thinking_of_making_an_analog_horror_series_need/
+Escaped Ending Image:
+https://stock.adobe.com/search/images?k=dark+door+light&asset_id=182108419
+Walking sound:
+https://www.youtube.com/watch?v=Ves2SnmMc34
+Walking sound ending:
+https://www.youtube.com/watch?v=mPgGg4MJKKc
+Sound Ending:
+https://www.youtube.com/watch?v=AxCVRo2w48Y
+Door slam sound:
+https://www.youtube.com/watch?v=zAVTuWX3dOg
+Eyes sound effect:
+https://www.youtube.com/watch?v=GpYBjbjm_mM
+Man Above picture:
+https://www.istockphoto.com/illustrations/man-from-aboves
+
+Update(2025):
+
+currently right now, the only way you can play this game is to run through IDE with JVM installed in your computer. You can try to run it through Jar file, but im not certain that it will work, ill try to fix this later on since
+i need to relearn everything in this mush up code that my 2024 self made, plus i have some other projects that I have in mind hahahahha. 
+
+
+
